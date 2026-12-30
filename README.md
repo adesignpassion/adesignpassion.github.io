@@ -199,6 +199,8 @@ calendar2027/
 ├── _headers                          # Security headers for Cloudflare Pages / Netlify
 ├── vercel.json                       # Security headers & APK download headers for Vercel
 ├── wallpaper.apk                     # Signed Android APK v1.0.6 (607 KB, 0 permissions)
+├── ADP_Calendar_2027_iOS_Widget_Scriptable.js   # Instant dark-mode iOS widget (Small/Medium/Large, offline)
+├── ADP_Calendar_2027_iOS_Xcode.zip   # Complete native SwiftUI iOS App + WidgetKit Xcode project
 ├── A_Design_Passion_2027_Gujarati_Calendar.pdf   # 12-page print-ready A4 PDF
 ├── adp_banner.jpg                    # 16:9 A Design Passion background banner
 ├── adp_logo.png                      # Official square brand logo
@@ -209,6 +211,13 @@ calendar2027/
 ├── qr_instagram.png                  # Scannable Instagram QR code
 └── qr_youtube.png                    # Scannable YouTube QR code
 ```
+
+---
+
+## iPhone & iPad (iOS) Support
+- **Instant Home Screen App (PWA):** Open `https://adesignpassion.github.io/` in Safari → **Share → Add to Home Screen**.
+- **Dark-Mode iOS Widget (Scriptable):** [ADP_Calendar_2027_iOS_Widget_Scriptable.js](./ADP_Calendar_2027_iOS_Widget_Scriptable.js) — `Small`, `Medium`, and `Large` offline widget with midnight auto-refresh (uses free **Scriptable** app from the App Store).
+- **Native SwiftUI App + WidgetKit Project:** [ADP_Calendar_2027_iOS_Xcode.zip](./ADP_Calendar_2027_iOS_Xcode.zip) — ready for Xcode on macOS or GitHub Actions `macos-15`.
 
 ---
 

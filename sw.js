@@ -1,4 +1,4 @@
-const CACHE_NAME = 'adp-gujcal-2027-v5';
+const CACHE_NAME = 'adp-gujcal-2027-v6';
 const ASSETS = [
   './',
   './index.html',
@@ -31,7 +31,7 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.endsWith('.apk') || url.pathname.endsWith('.pdf')) return;
+  if (url.pathname.endsWith('.apk') || url.pathname.endsWith('.pdf') || url.pathname.endsWith('.zip')) return;
   event.respondWith(
     caches.match(event.request).then((cached) => cached || fetch(event.request))
   );
