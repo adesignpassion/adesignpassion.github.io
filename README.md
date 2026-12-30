@@ -48,7 +48,7 @@ Follow **A Design Passion** for interior design walkthroughs, architectural layo
 All features requested for the **Gujarati Calendar 2027** website and companion app are included below in exact section order:
 
 ### 1. Hero Section — Daily Live Wallpaper
-- **Headline:** "A Fresh Wallpaper, Every Single Day."
+- **Headline:** `"A Fresh Wallpaper, Every Single Day."`
 - **Subheadline:** Explains that the custom Android live wallpaper automatically updates every day based on the current date — displaying the **Date, Month, Year, Gujarati Calendar Tithi, Vikram Samvat, A Design Passion promotion, and upcoming holidays**.
 - **Primary CTA Button:** `Download APK` linking to `./wallpaper.apk` (with the `download` attribute so it works at both `/` and `/calendar2027/`).
 - **Badge underneath:** `Android 8.0+ • Free Direct Download`

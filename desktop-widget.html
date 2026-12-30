@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'none';" />
+  <title>Gujarati Calendar 2027 — Desktop Widget</title>
+  <link rel="icon" type="image/png" href="assets/icon-192.png" />
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 1rem;
+      background: #081015;
+      color: #f6f1e8;
+      font-family: system-ui, -apple-system, 'Segoe UI', 'Noto Sans Gujarati', sans-serif;
+    }
+    .widget {
+      width: min(360px, 95vw);
+      background: linear-gradient(145deg, #102028, #0c171d 65%, #162932);
+      border: 1.5px solid rgba(227, 188, 128, 0.52);
+      border-radius: 22px;
+      padding: 1.25rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .top {
+      display: flex; align-items: center; justify-content: space-between; gap: 0.6rem;
+      padding-bottom: 0.85rem; border-bottom: 1px solid rgba(227, 188, 128, 0.22);
+    }
+    .brand { display: flex; align-items: center; gap: 0.55rem; }
+    .brand img { width: 30px; height: 30px; border-radius: 50%; border: 1px solid #e3bc80; background: #fafafa; }
+    .brand strong { font-size: 0.72rem; letter-spacing: 0.14em; color: #e3bc80; }
+    .vs { font-size: 0.72rem; font-weight: 700; color: #9db2ba; }
+    .main { display: flex; align-items: center; gap: 1rem; margin: 1.1rem 0; }
+    .day { font-family: Georgia, serif; font-size: 3.6rem; font-weight: 700; line-height: 0.95; color: #faf6ee; }
+    .mon { font-size: 1rem; font-weight: 700; letter-spacing: 0.08em; }
+    .wd { font-size: 0.82rem; color: #a6bac2; }
+    .tithi {
+      margin-top: 0.45rem; display: inline-block; padding: 0.28rem 0.65rem;
+      border-radius: 10px; background: rgba(227, 188, 128, 0.16);
+      border: 1px solid rgba(227, 188, 128, 0.5); color: #f2d29b;
+      font-size: 0.84rem; font-weight: 700;
+    }
+    .up {
+      background: rgba(6, 12, 16, 0.55); border: 1px solid rgba(227, 188, 128, 0.25);
+      border-radius: 14px; padding: 0.7rem 0.85rem;
+    }
+    .up h2 { font-size: 0.64rem; letter-spacing: 0.14em; color: #e3bc80; margin-bottom: 0.4rem; }
+    .row { display: flex; justify-content: space-between; font-size: 0.78rem; padding: 0.22rem 0; gap: 0.6rem; }
+    .row span:first-child { font-family: ui-monospace, monospace; color: #f2d29b; font-weight: 700; white-space: nowrap; }
+    .foot {
+      margin-top: 0.9rem; display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.68rem; color: #8ea3ab;
+    }
+    .foot a { color: #e3bc80; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <section class="widget" aria-label="Gujarati Calendar 2027 Dark Desktop Widget">
+    <div class="top">
+      <div class="brand">
+        <img src="assets/icon-192.png" alt="A Design Passion" />
+        <strong>A DESIGN PASSION</strong>
+      </div>
+      <span class="vs" id="w-vs">VS 2083</span>
+    </div>
+    <div class="main">
+      <div class="day" id="w-day">29</div>
+      <div>
+        <div class="mon" id="w-mon">DECEMBER 2026</div>
+        <div class="wd" id="w-wd">Tuesday</div>
+        <div class="tithi" id="w-tithi">માગશર વદ 6</div>
+      </div>
+    </div>
+    <div class="up">
+      <h2>UPCOMING HOLIDAYS</h2>
+      <div id="w-hols"></div>
+    </div>
+    <div class="foot">
+      <span>Gujarati Calendar 2027</span>
+      <a href="index.html">Open Full Calendar →</a>
+    </div>
+  </section>
+  <script src="desktop-widget.js"></script>
+</body>
+</html>

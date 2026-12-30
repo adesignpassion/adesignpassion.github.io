@@ -1,220 +1,365 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f2eb">
-  <meta name="description" content="A Design Passion — a home for thoughtful ideas and creative work.">
-  <title>A Design Passion</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --paper: #f5f2eb;
-      --ink: #20231f;
-      --muted: #696d63;
-      --accent: #d4f05a;
-      --line: rgba(32, 35, 31, .18);
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; }
-
-    .page {
-      width: min(100% - 48px, 1440px);
-      min-height: 100svh;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-    }
-
-    header {
-      min-height: 94px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .wordmark {
-      font-size: 15px;
-      font-weight: 750;
-      letter-spacing: -.04em;
-      text-decoration: none;
-    }
-
-    .top-note, .eyebrow, .footer-note {
-      color: var(--muted);
-      font-size: 11px;
-      font-weight: 650;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-    }
-
-    main {
-      flex: 1;
-      display: grid;
-      grid-template-columns: minmax(0, 1.25fr) minmax(260px, .75fr);
-      align-items: center;
-      gap: clamp(40px, 9vw, 150px);
-      padding: clamp(80px, 13vh, 150px) 0;
-    }
-
-    .eyebrow { margin: 0 0 28px; }
-
-    h1 {
-      max-width: 850px;
-      margin: 0;
-      font-size: clamp(64px, 10.5vw, 154px);
-      font-weight: 620;
-      letter-spacing: -.095em;
-      line-height: .91;
-    }
-
-    h1 span {
-      display: block;
-      width: fit-content;
-      position: relative;
-      z-index: 0;
-    }
-
-    h1 span::after {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      height: .3em;
-      left: .02em;
-      right: -.03em;
-      bottom: .02em;
-      background: var(--accent);
-      transform: rotate(-1.2deg);
-    }
-
-    .intro {
-      max-width: 320px;
-      align-self: end;
-      padding-bottom: 9px;
-    }
-
-    .intro p {
-      margin: 0 0 30px;
-      font-size: clamp(18px, 1.7vw, 22px);
-      letter-spacing: -.035em;
-      line-height: 1.5;
-    }
-
-    .index-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--ink);
-      font-size: 13px;
-      font-weight: 650;
-      text-decoration: none;
-    }
-
-    .index-link span { font-size: 18px; transition: transform .2s ease; }
-    .index-link:hover span { transform: translate(3px, -3px); }
-
-    .orbit {
-      position: fixed;
-      width: clamp(170px, 21vw, 300px);
-      aspect-ratio: 1;
-      right: max(-5vw, -80px);
-      top: 22%;
-      border: 1px solid var(--line);
-      border-radius: 50%;
-      pointer-events: none;
-    }
-
-    .orbit::before, .orbit::after {
-      content: "";
-      position: absolute;
-      border: 1px solid var(--line);
-      border-radius: 50%;
-      inset: 12%;
-    }
-
-    .orbit::after {
-      inset: 28%;
-      background: var(--accent);
-      border: 0;
-    }
-
-    footer {
-      min-height: 74px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-top: 1px solid var(--line);
-    }
-
-    .footer-note { margin: 0; font-size: 10px; }
-    .year { color: var(--muted); font-size: 12px; }
-    .footer-link {
-      color: var(--muted);
-      font-size: 12px;
-      text-decoration: none;
-    }
-    .footer-link:hover { color: var(--ink); }
-
-    @media (max-width: 760px) {
-      .page { width: min(100% - 36px, 600px); }
-      header { min-height: 76px; }
-      .top-note { font-size: 9px; }
-      main {
-        grid-template-columns: 1fr;
-        align-content: center;
-        gap: 42px;
-        padding: 80px 0;
-      }
-      h1 { font-size: clamp(62px, 17vw, 112px); }
-      .intro { align-self: auto; }
-      .intro p { max-width: 360px; }
-      .orbit { width: 180px; top: 16%; right: -70px; opacity: .6; }
-      footer { gap: 12px; flex-wrap: wrap; padding: 16px 0; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
-    }
-  </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Gujarati Calendar 2027 (Vikram Samvat 2083–2084) by A Design Passion — interactive web calendar, Gujarat & national holidays, Windows & Mac desktop widget, and free daily-changing Android live wallpaper APK." />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#1B3A46" />
+  <link rel="canonical" href="https://adesignpassion.github.io/" />
+  <meta property="og:url" content="https://adesignpassion.github.io/" />
+  <meta property="og:title" content="Gujarati Calendar 2027 — A Design Passion" />
+  <title>Gujarati Calendar 2027 — A Design Passion | Daily Live Wallpaper &amp; Desktop Widget</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="assets/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="page">
-    <header>
-      <a class="wordmark" href="/" aria-label="A Design Passion home">ADP®</a>
-      <span class="top-note">An independent creative space</span>
-    </header>
+  <div class="brand-rule" aria-hidden="true"></div>
 
-    <main>
-      <section aria-labelledby="headline">
-        <p class="eyebrow">Ideas, made with intention</p>
-        <h1 id="headline">A design <span>passion.</span></h1>
-      </section>
-      <aside class="intro">
-        <p>A home for thoughtful ideas, visual experiments, and creative work in progress.</p>
-        <a class="index-link" href="https://github.com/adesignpassion">Explore on GitHub <span aria-hidden="true">↗</span></a>
-      </aside>
-    </main>
+  <!-- Swipeable Side Menu Drawer (Modern Web Guidance <dialog>) -->
+  <dialog class="Drawer" id="drawer" aria-label="Navigation menu">
+    <div class="Drawer-scroller">
+      <nav class="Drawer-sheet">
+        <div class="drawer-head">
+          <div class="drawer-brand">
+            <img src="assets/icon-192.png" alt="A Design Passion logo" />
+            <div>
+              <strong style="font-family:var(--font-serif);display:block;font-size:1rem;">A Design Passion</strong>
+              <small style="color:var(--gold);font-size:0.72rem;">Gujarati Calendar 2027</small>
+            </div>
+          </div>
+          <button type="button" class="icon-btn" id="drawer-close" aria-label="Close menu" autofocus>✕</button>
+        </div>
 
-    <div class="orbit" aria-hidden="true"></div>
+        <img class="drawer-banner" src="assets/adp_banner.jpg" alt="A Design Passion studio banner" />
 
-    <footer>
-      <p class="footer-note">Thoughtfully made · Open to what's next</p>
-      <a class="footer-link" href="./readme.html">Read the project README <span aria-hidden="true">↗</span></a>
-      <span class="year" id="year"></span>
-    </footer>
-  </div>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+        <div class="drawer-section-lbl">Explore</div>
+        <a class="drawer-item" href="#wallpaper" data-close-drawer>📱 Live Wallpaper APK</a>
+        <a class="drawer-item" href="#calendar" data-close-drawer>📅 Full Calendar 2027</a>
+        <a class="drawer-item" href="#holidays" data-close-drawer>🎉 Holidays 2027</a>
+        <a class="drawer-item" href="#desktop-widget" data-close-drawer>🖥 Desktop Widget (PC &amp; Mac)</a>
+        <a class="drawer-item" href="assets/A_Design_Passion_2027_Gujarati_Calendar.pdf" download data-close-drawer>📄 Download 12-Page PDF</a>
+
+        <div class="drawer-section-lbl">Appearance</div>
+        <button type="button" class="drawer-item" id="drawer-light-btn">☀ Light Mode</button>
+        <button type="button" class="drawer-item" id="drawer-dark-btn">🌙 Dark Mode</button>
+
+        <div class="drawer-section-lbl">Links &amp; Privacy</div>
+        <a class="drawer-item" href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==" target="_blank" rel="noopener noreferrer">📸 Instagram @a_design_passion00</a>
+        <a class="drawer-item" href="https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo" target="_blank" rel="noopener noreferrer">▶ YouTube @adesignpassion</a>
+        <a class="drawer-item" href="privacy.html">🔒 Privacy Policy &amp; About</a>
+
+        <div class="drawer-foot">
+          Contact: <a href="mailto:nagori.ott01@gmail.com">nagori.ott01@gmail.com</a><br />
+          Open to all ages • Offline &amp; privacy-first
+        </div>
+      </nav>
+    </div>
+  </dialog>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <button type="button" class="icon-btn" id="drawer-open" aria-label="Open side menu" aria-expanded="false" aria-controls="drawer">☰</button>
+        <a class="nav-brand" href="#wallpaper">
+          <img src="assets/icon-192.png" alt="A Design Passion" />
+          <span>
+            <span class="nav-brand-name" style="display:block;">Gujarati Calendar 2027</span>
+            <span class="nav-brand-sub" style="display:block;">A Design Passion • VS 2083–2084</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="topbar-links" aria-label="Primary">
+        <a class="nav-link" href="#wallpaper">Live Wallpaper</a>
+        <a class="nav-link" href="#calendar">Full Calendar</a>
+        <a class="nav-link" href="#holidays">Holidays</a>
+        <a class="nav-link" href="#desktop-widget">Desktop Widget</a>
+        <a class="nav-link" href="privacy.html">Privacy</a>
+      </nav>
+
+      <button type="button" class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle light and dark theme">
+        <span id="theme-toggle-label">☀ Light</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. HERO SECTION (Exact Requested Structure) -->
+    <section class="hero" id="wallpaper" aria-labelledby="hero-heading">
+      <div>
+        <span class="eyebrow">Android Live Wallpaper &amp; Calendar 2027</span>
+        <h1 id="hero-heading">A Fresh Wallpaper, Every Single Day.</h1>
+        <p class="hero-sub">
+          This custom Android live wallpaper automatically updates its artwork daily based on the current date — showcasing today’s date, Gujarati Vikram Samvat tithi, upcoming Gujarat &amp; national holidays, and A Design Passion styling right on your home screen.
+        </p>
+
+        <div class="hero-actions">
+          <div class="cta-row">
+            <a class="btn-primary" href="./wallpaper.apk" download="wallpaper.apk" id="hero-download-btn">
+              ⬇ Download APK
+            </a>
+            <a class="btn-secondary" href="#calendar">Open Full 2027 Calendar</a>
+          </div>
+          <span class="apk-badge">Android 8.0+ • Free Direct Download</span>
+          <small style="color:var(--ink-muted);font-size:0.74rem;font-family:var(--font-mono);">
+            Zero permissions • 100% offline • Verified APK (1.2 MB)
+          </small>
+        </div>
+      </div>
+
+      <div class="phone-stage">
+        <div class="phone-frame" aria-label="Live wallpaper smartphone preview">
+          <div class="phone-screen" id="wp-screen">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="wp-arch" aria-hidden="true"></div>
+
+            <div class="wp-brand">
+              <img src="assets/icon-192.png" alt="A Design Passion" />
+              <div class="wp-brand-name">A DESIGN PASSION</div>
+            </div>
+
+            <div class="wp-date-block">
+              <div class="wp-weekday" id="wp-weekday">TUESDAY</div>
+              <div class="wp-day" id="wp-day">29</div>
+              <div class="wp-month-year" id="wp-month-year">DECEMBER 2026</div>
+              <div class="wp-tithi-pill">
+                <div class="wp-tithi-gu" id="wp-tithi-gu">માગશર વદ 6</div>
+                <div class="wp-tithi-en" id="wp-tithi-en">Magshar Vad 6 • VS 2083</div>
+              </div>
+            </div>
+
+            <div class="wp-upcoming">
+              <div class="wp-up-head">UPCOMING HOLIDAYS</div>
+              <div id="wp-upcoming-list"></div>
+            </div>
+
+            <div class="wp-foot">@a_design_passion00 • @adesignpassion</div>
+          </div>
+        </div>
+        <div class="preview-controls">
+          <button type="button" class="mini-btn" id="wp-prev-day">‹ Prev Day</button>
+          <button type="button" class="mini-btn" id="wp-today">Today</button>
+          <button type="button" class="mini-btn" id="wp-next-day">Next Day ›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. "HOW TO INSTALL" SECTION (3-Step Guide) -->
+    <section class="section" id="how-to-install" aria-labelledby="install-heading">
+      <div class="section-head">
+        <span class="eyebrow">Quick Setup</span>
+        <h2 id="install-heading">How to Install</h2>
+        <p>Simple 3-step setup — takes less than a minute and works completely offline.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="glass-card">
+          <div class="step-num">01</div>
+          <h3>Download &amp; Open</h3>
+          <p>Tap "Download APK" above and open the downloaded file from your notifications or My Files app.</p>
+        </article>
+        <article class="glass-card">
+          <div class="step-num">02</div>
+          <h3>Allow Installation</h3>
+          <p>Allow "Install unknown apps" if prompted (and on Samsung phones, temporarily disable Auto Blocker in Security settings if needed).</p>
+        </article>
+        <article class="glass-card">
+          <div class="step-num">03</div>
+          <h3>Apply Live Wallpaper</h3>
+          <p>Open your phone's Wallpaper settings (or the Google Wallpapers app), select Live Wallpapers, and apply.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. "LATEST ON INSTAGRAM" SECTION (3x2 Desktop / 2x3 Mobile) -->
+    <section class="section" id="instagram" aria-labelledby="ig-heading">
+      <div class="section-head">
+        <span class="eyebrow">Studio Feed</span>
+        <h2 id="ig-heading">Latest on Instagram</h2>
+        <p>
+          Follow <a class="ig-sub-link" href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==" target="_blank" rel="noopener noreferrer">@a_design_passion00</a> for daily interior design ideas, architectural layouts &amp; festival styling.
+        </p>
+      </div>
+
+      <!--
+        ================================================================
+        [PASTE YOUR BEHOLD / ELFSIGHT EMBED CODE HERE]
+        Replace the static fallback tiles inside #ig-embed-container
+        below with your Behold or Elfsight widget snippet, and update
+        Content-Security-Policy in _headers / meta tag to allow its origin.
+        ================================================================
+      -->
+      <div class="ig-grid" id="ig-embed-container">
+        <a class="ig-tile ig-tile-1" href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==" target="_blank" rel="noopener noreferrer">
+          <div class="ig-tile-body"><span class="ig-tile-kicker">Living Room</span><div class="ig-tile-title">Warm Modern Minimalist Layout</div></div>
+        </a>
+        <a class="ig-tile ig-tile-2" href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==" target="_blank" rel="noopener noreferrer">
+          <div class="ig-tile-body"><span class="ig-tile-kicker">Floor Plans</span><div class="ig-tile-title">2 BHK Space Optimization</div></div>
+        </a>
+        <a class="ig-tile ig-tile-3" href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==" target="_blank" rel="noopener noreferrer">
+          <div class="ig-tile-body"><span class="ig-tile-kicker">Lighting</span><div class="ig-tile-title">Brass &amp; Fluted Oak Accents</div></div>
+        </a>
+        <a class="ig-tile ig-tile-4" href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==" target="_blank" rel="noopener noreferrer">
+          <div class="ig-tile-body"><span class="ig-tile-kicker">Color Palette</span><div class="ig-tile-title">Teal, Gold &amp; Coral Pairing</div></div>
+        </a>
+        <a class="ig-tile ig-tile-5" href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==" target="_blank" rel="noopener noreferrer">
+          <div class="ig-tile-body"><span class="ig-tile-kicker">Kitchen Design</span><div class="ig-tile-title">Indian Utility &amp; Pantry Tips</div></div>
+        </a>
+        <a class="ig-tile ig-tile-6" href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==" target="_blank" rel="noopener noreferrer">
+          <div class="ig-tile-body"><span class="ig-tile-kicker">2027 Edition</span><div class="ig-tile-title">Gujarati Calendar &amp; Wallpapers</div></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- CREATOR BRAND BANNER (Logo + Banner in Background + Links + QR Codes) -->
+    <section class="creator-banner" aria-label="A Design Passion Creator Links">
+      <img class="creator-banner-bg" src="assets/adp_banner.jpg" alt="" aria-hidden="true" />
+      <div class="creator-banner-scrim" aria-hidden="true"></div>
+      <div class="creator-banner-inner">
+        <div class="creator-logo-card">
+          <img src="assets/adp_logo.png" alt="A Design Passion Official Logo" />
+        </div>
+        <div class="creator-copy">
+          <span class="eyebrow" style="margin-bottom:0.2rem;">Created By</span>
+          <h2>A Design Passion</h2>
+          <p>Interior design guides, home walkthroughs, modern Indian spaces, and the official Gujarati Calendar 2027 edition (print PDF, Android app, live wallpaper &amp; desktop widget).</p>
+          <div class="creator-social-row">
+            <a class="soc-btn soc-ig" href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==" target="_blank" rel="noopener noreferrer">📸 Instagram</a>
+            <a class="soc-btn soc-yt" href="https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo" target="_blank" rel="noopener noreferrer">▶ YouTube</a>
+            <a class="soc-btn soc-pdf" href="assets/A_Design_Passion_2027_Gujarati_Calendar.pdf" download>📄 Download 2027 PDF</a>
+          </div>
+        </div>
+        <div class="creator-qrs">
+          <a class="qr-mini" href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==" target="_blank" rel="noopener noreferrer">
+            <img src="assets/qr_instagram.png" alt="Instagram QR code for A Design Passion" />
+            <span>INSTAGRAM</span>
+          </a>
+          <a class="qr-mini" href="https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo" target="_blank" rel="noopener noreferrer">
+            <img src="assets/qr_youtube.png" alt="YouTube QR code for A Design Passion" />
+            <span>YOUTUBE</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL INTERACTIVE 2027 GUJARATI CALENDAR -->
+    <section class="section" id="calendar" aria-labelledby="calendar-heading">
+      <div class="section-head">
+        <span class="eyebrow">Vikram Samvat 2083–2084 • Ahmedabad IST</span>
+        <h2 id="calendar-heading">Interactive Gujarati Calendar 2027</h2>
+        <p>Click any date to enlarge it with full Gujarati tithi, moon phase, sunrise timing, and holiday details.</p>
+      </div>
+
+      <div class="cal-shell">
+        <div class="cal-header">
+          <div class="cal-nav">
+            <button type="button" class="icon-btn" id="cal-prev" aria-label="Previous month">‹</button>
+            <div class="cal-month-title" id="cal-month-title">JANUARY 2027</div>
+            <button type="button" class="icon-btn" id="cal-next" aria-label="Next month">›</button>
+          </div>
+          <div class="cal-gu-pill" id="cal-gu-pill">માગશર – પોષ • VS 2083</div>
+        </div>
+
+        <div class="month-strip" id="month-strip" role="tablist" aria-label="Select month"></div>
+
+        <div class="cal-weekdays" aria-hidden="true">
+          <div class="sun">SUN • રવિ</div>
+          <div>MON • સોમ</div>
+          <div>TUE • મંગળ</div>
+          <div>WED • બુધ</div>
+          <div>THU • ગુરુ</div>
+          <div>FRI • શુક્ર</div>
+          <div>SAT • શનિ</div>
+        </div>
+        <div class="cal-grid" id="cal-grid" role="grid" aria-label="Monthly calendar"></div>
+      </div>
+    </section>
+
+    <!-- HOLIDAYS 2027 DIRECTORY -->
+    <section class="section" id="holidays" aria-labelledby="hol-heading">
+      <div class="section-head">
+        <span class="eyebrow">Official 2027 Schedule</span>
+        <h2 id="hol-heading">Gujarat &amp; National Holidays 2027</h2>
+        <p>Filter by public/national holidays, Gujarat cultural festivals, or optional observances. Click any card for full tithi details.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter holidays">
+        <button type="button" class="filter-btn active" data-filter="all">All (72)</button>
+        <button type="button" class="filter-btn" data-filter="public">Public &amp; National</button>
+        <button type="button" class="filter-btn" data-filter="gujarat">Gujarat Festivals</button>
+        <button type="button" class="filter-btn" data-filter="observance">Optional &amp; Calendar</button>
+      </div>
+      <div class="hol-grid" id="hol-grid"></div>
+    </section>
+
+    <!-- DESKTOP WIDGET (WINDOWS PC & MAC) -->
+    <section class="section" id="desktop-widget" aria-labelledby="dw-heading">
+      <div class="section-head">
+        <span class="eyebrow">Desktop Companion</span>
+        <h2 id="dw-heading">Add Widget to Windows PC &amp; Mac</h2>
+        <p>Keep today’s date, Gujarati tithi, and upcoming holidays pinned right on your desktop — offline and completely free.</p>
+      </div>
+      <div class="widget-cards">
+        <article class="glass-card">
+          <h3>Windows PC (Windows 10 / 11)</h3>
+          <p>Open this site in <strong>Microsoft Edge</strong> or <strong>Google Chrome</strong>, click the <strong>Install app</strong> icon in the address bar (or menu → Apps → Install), then pin the compact widget to your taskbar or startup.</p>
+          <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.6rem;">
+            <button type="button" class="btn-secondary" id="pwa-install-btn" hidden>⬇ Install Desktop App</button>
+            <a class="btn-secondary" href="desktop-widget.html" target="_blank" rel="noopener">Open Floating Widget</a>
+          </div>
+        </article>
+        <article class="glass-card">
+          <h3>Mac (macOS Sonoma &amp; Newer)</h3>
+          <p>Open this site in <strong>Safari</strong> and select <strong>File → Add to Dock…</strong> to launch Gujarati Calendar 2027 as a native desktop app, or open the floating widget page offline anytime.</p>
+          <div style="margin-top:1rem;">
+            <a class="btn-secondary" href="desktop-widget.html" download="Gujarati_Calendar_2027_Widget.html">⬇ Download Standalone Widget</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 4. MINIMALIST FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>© 2027 <strong>A Design Passion</strong> • Contact: <a href="mailto:nagori.ott01@gmail.com">nagori.ott01@gmail.com</a></div>
+      <div class="footer-links">
+        <a href="./wallpaper.apk" download="wallpaper.apk">Download APK</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶ YouTube</a>
+        <a href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg class="ig-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          <span>Instagram</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Enlarged Date Detail Modal (<dialog closedby="any"> + fallback in app.js) -->
+  <dialog class="date-dialog" id="date-dialog" closedby="any" aria-labelledby="dlg-title">
+    <div class="dlg-body">
+      <div class="dlg-top">
+        <div>
+          <div class="dlg-sub" id="dlg-sub">JANUARY 2027 • FRIDAY</div>
+          <h2 class="dlg-big-num" id="dlg-title">01</h2>
+        </div>
+        <button type="button" class="icon-btn" id="dlg-x" aria-label="Close date details">✕</button>
+      </div>
+      <div class="dlg-panchang">
+        <div class="dlg-panchang-gu" id="dlg-gu">માગશર વદ 9</div>
+        <div id="dlg-en" style="font-size:0.9rem;margin-top:0.2rem;">Magshar Vad 9 • Vikram Samvat 2083</div>
+        <div id="dlg-sr" style="font-size:0.78rem;color:var(--ink-muted);margin-top:0.35rem;">Sunrise (Ahmedabad IST): 07:20</div>
+      </div>
+      <div class="dlg-hol-list" id="dlg-hols"></div>
+      <button type="button" class="dlg-close-btn" id="dlg-close">Close</button>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
