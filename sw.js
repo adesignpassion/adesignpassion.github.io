@@ -1,4 +1,4 @@
-const CACHE_NAME = 'adp-gujcal-2027-v3';
+const CACHE_NAME = 'adp-gujcal-2027-v4';
 const ASSETS = [
   './',
   './index.html',
