@@ -160,6 +160,12 @@
 
     .footer-note { margin: 0; font-size: 10px; }
     .year { color: var(--muted); font-size: 12px; }
+    .footer-link {
+      color: var(--muted);
+      font-size: 12px;
+      text-decoration: none;
+    }
+    .footer-link:hover { color: var(--ink); }
 
     @media (max-width: 760px) {
       .page { width: min(100% - 36px, 600px); }
@@ -175,6 +181,7 @@
       .intro { align-self: auto; }
       .intro p { max-width: 360px; }
       .orbit { width: 180px; top: 16%; right: -70px; opacity: .6; }
+      footer { gap: 12px; flex-wrap: wrap; padding: 16px 0; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -204,6 +211,7 @@
 
     <footer>
       <p class="footer-note">Thoughtfully made · Open to what's next</p>
+      <a class="footer-link" href="./readme.html">Read the project README <span aria-hidden="true">↗</span></a>
       <span class="year" id="year"></span>
     </footer>
   </div>
