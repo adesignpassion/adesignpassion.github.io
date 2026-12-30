@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="./wallpaper.apk"><strong>⬇ Download Android APK (v1.0.4)</strong></a> &nbsp;•&nbsp;
+  <a href="./wallpaper.apk"><strong>⬇ Download Android APK (v1.0.6)</strong></a> &nbsp;•&nbsp;
   <a href="./A_Design_Passion_2027_Gujarati_Calendar.pdf"><strong>📄 Download 2027 PDF</strong></a> &nbsp;•&nbsp;
   <a href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw=="><strong>📸 Instagram</strong></a> &nbsp;•&nbsp;
   <a href="https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo"><strong>▶ YouTube</strong></a>
@@ -129,21 +129,21 @@ Current verified release bundled in this repository:
 
 | Field | Value |
 | :--- | :--- |
-| **App Label** | Gujarati Calendar 2027 |
+| **App Label** | A Design Passion - Calendar 2027 |
 | **Package ID** | `com.adesignpassion.gujaraticalendar2027` |
 | **File Name** | `wallpaper.apk` (placed in the website root) |
-| **Version** | `1.0.4` (`versionCode=5`) |
+| **Version** | `1.0.6` (`versionCode=7`) |
 | **File Size** | `607 KB` (under GitHub's 100 MB file limit) |
 | **Android Support** | Android 8.0+ (`minSdk 26`, `targetSdk 35`) |
 | **Permissions** | **0 permissions** (no internet, location, storage, or tracking) |
 | **Signature** | APK Signature Scheme v2 & v3 verified |
-| **SHA-256** | `36b85b1f50d48fb88cd847818f390a3f794ca5bdcdc959a877615236caeea619` |
+| **SHA-256** | `007749fb6ce62e4eedce2ea2a0c3c71469639186b1b24eab021120a22d79605b` |
 
 ### How to Upload / Replace `wallpaper.apk` on GitHub
 1. **Option A — Direct Upload (Recommended for files under 25 MB via browser):**
    - Open your GitHub repository → click **Add file → Upload files**.
    - Drag **`wallpaper.apk`** into the **root folder** (right next to `index.html`).
-   - Scroll down, enter a commit message like `Upload Gujarati Calendar 2027 APK v1.0.4`, and click **Commit changes**.
+   - Scroll down, enter a commit message like `Upload Gujarati Calendar 2027 APK v1.0.6`, and click **Commit changes**.
    - Both download buttons (`href="./wallpaper.apk" download="wallpaper.apk"`) will immediately serve the uploaded APK!
 
 2. **Option B — Using Git CLI (Recommended for updates):**
@@ -156,7 +156,7 @@ Current verified release bundled in this repository:
 
 3. **Option C — GitHub Releases (Optional backup mirror for version history):**
    - Go to **Releases → Draft a new release** on GitHub.
-   - Create tag `v1.0.4`, attach `wallpaper.apk`, paste the SHA-256 checksum in the release notes, and publish.
+   - Create tag `v1.0.6`, attach `wallpaper.apk`, paste the SHA-256 checksum in the release notes, and publish.
    - You can link directly to `https://github.com/<USERNAME>/<REPO>/releases/latest/download/wallpaper.apk`.
 
 ### HTML Snippet for the APK Download Button
@@ -171,7 +171,7 @@ Current verified release bundled in this repository:
 
 ---
 
-## Companion Android App Features (Included in `wallpaper.apk` v1.0.4)
+## Companion Android App Features (Included in `wallpaper.apk` v1.0.6)
 - **Full Interactive Gujarati Calendar 2027** with click-to-enlarge date popup.
 - **Side Menu:** Full Calendar, Holidays 2027, Light Mode, Dark Mode, Set Daily Live Wallpaper, About & Privacy, plus **Instagram (`@a_design_passion00`)** and **YouTube (`@adesignpassion`)** quick links.
 - **Dark-Mode Home Screen Widget** showing today's date, Gujarati tithi, Vikram Samvat, and next holiday.
@@ -198,7 +198,7 @@ calendar2027/
 ├── sw.js                             # Offline-ready service worker (relative paths)
 ├── _headers                          # Security headers for Cloudflare Pages / Netlify
 ├── vercel.json                       # Security headers & APK download headers for Vercel
-├── wallpaper.apk                     # Signed Android APK v1.0.4 (607 KB, 0 permissions)
+├── wallpaper.apk                     # Signed Android APK v1.0.6 (607 KB, 0 permissions)
 ├── A_Design_Passion_2027_Gujarati_Calendar.pdf   # 12-page print-ready A4 PDF
 ├── adp_banner.jpg                    # 16:9 A Design Passion background banner
 ├── adp_logo.png                      # Official square brand logo
