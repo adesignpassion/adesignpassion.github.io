@@ -10,7 +10,7 @@
   document.getElementById('w-mon').textContent = `${MONTHS[now.getMonth() + 1].toUpperCase()} ${now.getFullYear()}`;
   document.getElementById('w-wd').textContent = WDAYS[now.getDay()];
 
-  fetch('./assets/calendar_2027.json')
+  fetch('./calendar_2027.json')
     .then((r) => r.json())
     .then((data) => {
       const info = data.days.find((d) => d.d === iso) || data.fallbackDays2026[iso] || data.days[0];

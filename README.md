@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/adp_banner.jpg" alt="A Design Passion Studio Banner" width="100%" />
+  <img src="adp_banner.jpg" alt="A Design Passion Studio Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/adp_logo.png" alt="A Design Passion Logo" width="130" />
+  <img src="adp_logo.png" alt="A Design Passion Logo" width="130" />
 </p>
 
 <h1 align="center">Gujarati Calendar 2027 — A Design Passion</h1>
@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="./wallpaper.apk"><strong>⬇ Download Android APK (v1.0.4)</strong></a> &nbsp;•&nbsp;
-  <a href="./assets/A_Design_Passion_2027_Gujarati_Calendar.pdf"><strong>📄 Download 2027 PDF</strong></a> &nbsp;•&nbsp;
+  <a href="./A_Design_Passion_2027_Gujarati_Calendar.pdf"><strong>📄 Download 2027 PDF</strong></a> &nbsp;•&nbsp;
   <a href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw=="><strong>📸 Instagram</strong></a> &nbsp;•&nbsp;
   <a href="https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo"><strong>▶ YouTube</strong></a>
 </p>
@@ -30,14 +30,14 @@
 Follow **A Design Passion** for interior design walkthroughs, architectural layouts, festival decor ideas, and 2027 Gujarati Calendar updates:
 
 <p align="center">
-  <img src="assets/adp_banner.jpg" alt="A Design Passion 16:9 Banner" width="720" />
+  <img src="adp_banner.jpg" alt="A Design Passion 16:9 Banner" width="720" />
 </p>
 
 | Brand Asset / Channel | Preview / QR Code | Link / Handle |
 | :--- | :---: | :--- |
-| **Official Logo** | <img src="assets/adp_logo.png" alt="A Design Passion Logo" width="120" /> | **A Design Passion** |
-| **Instagram** | <img src="assets/qr_instagram.png" alt="Instagram QR Code" width="120" /> | [`@a_design_passion00`](https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==) |
-| **YouTube** | <img src="assets/qr_youtube.png" alt="YouTube QR Code" width="120" /> | [`@adesignpassion`](https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo) |
+| **Official Logo** | <img src="adp_logo.png" alt="A Design Passion Logo" width="120" /> | **A Design Passion** |
+| **Instagram** | <img src="qr_instagram.png" alt="Instagram QR Code" width="120" /> | [`@a_design_passion00`](https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==) |
+| **YouTube** | <img src="qr_youtube.png" alt="YouTube QR Code" width="120" /> | [`@adesignpassion`](https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo) |
 | **Contact Email** | — | `nagori.ott01@gmail.com` |
 | **Planned Website URL** | — | `https://adesignpassion.com/calendar2027/` |
 
@@ -103,8 +103,8 @@ To embed a featured **A Design Passion** YouTube video directly on the website (
 > **Important CSP Update:** When adding YouTube or Behold/Elfsight embeds, add `frame-src https://www.youtube-nocookie.com;` (and the Instagram widget origin) to the `Content-Security-Policy` meta tag in `index.html` and in `_headers` / `vercel.json`.
 
 ### 5. Creator Brand Banner (Logo + Background Banner + Links + QR Codes)
-- Uses the uploaded **16:9 studio banner** (`assets/adp_banner.jpg`) as the dark-scrim background.
-- Features the **square brand logo** (`assets/adp_logo.png`) on the left, **A Design Passion** studio copy in the center, and **scannable QR codes** (`assets/qr_instagram.png` and `assets/qr_youtube.png`) plus direct Instagram, YouTube, and 12-page A4 PDF download buttons.
+- Uses the uploaded **16:9 studio banner** (`adp_banner.jpg`) as the dark-scrim background.
+- Features the **square brand logo** (`adp_logo.png`) on the left, **A Design Passion** studio copy in the center, and **scannable QR codes** (`qr_instagram.png` and `qr_youtube.png`) plus direct Instagram, YouTube, and 12-page A4 PDF download buttons.
 
 ### 6. Full Interactive Gujarati Calendar 2027 & Side Menu
 - **Side Menu Drawer:** `Full Calendar`, `Holidays 2027`, `Light Mode`, `Dark Mode`, `Desktop Widget`, and `Privacy Policy`.
@@ -112,7 +112,7 @@ To embed a featured **A Design Passion** YouTube video directly on the website (
 - **Click-to-Enlarge Date Details:** Clicking any date opens a clean modal with large date number, Gujarati month & tithi, Vikram Samvat year, sunrise time (IST), and holiday details.
 - **Holidays Tab:** Filterable full-year list (`All`, `Public`, `Gujarat`, `Optional`).
 - **Windows PC & Mac Desktop Widget:** [`desktop-widget.html`](desktop-widget.html) — installable dark-mode PWA widget showing today's date, Gujarati tithi, Vikram Samvat, and next holiday.
-- **Printable Calendar PDF:** [`assets/A_Design_Passion_2027_Gujarati_Calendar.pdf`](assets/A_Design_Passion_2027_Gujarati_Calendar.pdf) (12-page print-ready A4 calendar with logo, banner, and scannable QR codes on every page).
+- **Printable Calendar PDF:** [`A_Design_Passion_2027_Gujarati_Calendar.pdf`](A_Design_Passion_2027_Gujarati_Calendar.pdf) (12-page print-ready A4 calendar with logo, banner, and scannable QR codes on every page).
 
 ### 7. Aesthetic, Privacy & Security
 - **Dark-Mode Default:** Sleek dark glassmorphism cards, smooth hover animations, high-contrast typography, plus a working **Light / Dark Mode toggle**.
@@ -199,16 +199,15 @@ calendar2027/
 ├── _headers                          # Security headers for Cloudflare Pages / Netlify
 ├── vercel.json                       # Security headers & APK download headers for Vercel
 ├── wallpaper.apk                     # Signed Android APK v1.0.4 (607 KB, 0 permissions)
-└── assets/
-    ├── A_Design_Passion_2027_Gujarati_Calendar.pdf   # 12-page print-ready A4 PDF
-    ├── adp_banner.jpg                # 16:9 A Design Passion background banner
-    ├── adp_logo.png                  # Official square brand logo
-    ├── apple-touch-icon.png          # iOS/macOS home-screen icon
-    ├── calendar_2027.json            # 365-day panchang & 72 Gujarat/national holidays
-    ├── icon-192.png                  # PWA icon (192x192)
-    ├── icon-512.png                  # PWA icon (512x512)
-    ├── qr_instagram.png              # Scannable Instagram QR code
-    └── qr_youtube.png                # Scannable YouTube QR code
+├── A_Design_Passion_2027_Gujarati_Calendar.pdf   # 12-page print-ready A4 PDF
+├── adp_banner.jpg                    # 16:9 A Design Passion background banner
+├── adp_logo.png                      # Official square brand logo
+├── apple-touch-icon.png              # iOS/macOS home-screen icon
+├── calendar_2027.json                # 365-day panchang & 72 Gujarat/national holidays
+├── icon-192.png                      # PWA icon (192x192)
+├── icon-512.png                      # PWA icon (512x512)
+├── qr_instagram.png                  # Scannable Instagram QR code
+└── qr_youtube.png                    # Scannable YouTube QR code
 ```
 
 ---

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'adp-gujcal-2027-v2';
+const CACHE_NAME = 'adp-gujcal-2027-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -7,12 +7,12 @@ const ASSETS = [
   './privacy.html',
   './desktop-widget.html',
   './manifest.json',
-  './assets/calendar_2027.json',
-  './assets/adp_logo.png',
-  './assets/adp_banner.jpg',
-  './assets/qr_instagram.png',
-  './assets/qr_youtube.png',
-  './assets/icon-192.png'
+  './calendar_2027.json',
+  './adp_logo.png',
+  './adp_banner.jpg',
+  './qr_instagram.png',
+  './qr_youtube.png',
+  './icon-192.png'
 ];
 
 self.addEventListener('install', (event) => {

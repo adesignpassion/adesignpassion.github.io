@@ -363,7 +363,7 @@
     });
   });
 
-  fetch('./assets/calendar_2027.json')
+  fetch('./calendar_2027.json')
     .then((r) => r.json())
     .then((data) => {
       payload = data;
