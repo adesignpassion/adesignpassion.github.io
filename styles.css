@@ -455,13 +455,16 @@ img { max-width: 100%; display: block; }
 .soc-btn:hover { transform: translateY(-2px); opacity: 0.93; }
 .soc-ig { background: linear-gradient(135deg, #c13584, #e1306c); }
 .soc-yt { background: #c93a2d; }
+.soc-wa { background: #1d9a55; }
 .soc-pdf { background: #1b3a46; border: 1px solid rgba(227, 188, 128, 0.45); }
 
 .creator-qrs {
   display: flex;
-  gap: 0.8rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
   background: rgba(255, 255, 255, 0.96);
-  padding: 0.75rem;
+  padding: 0.7rem;
   border-radius: 16px;
   border: 1px solid rgba(222, 184, 130, 0.65);
   color: #17272e;
@@ -470,20 +473,20 @@ img { max-width: 100%; display: block; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 98px;
+  width: 86px;
   text-align: center;
 }
 .qr-mini img {
-  width: 92px;
-  height: 92px;
+  width: 80px;
+  height: 80px;
   border-radius: 8px;
   border: 1px solid #e3ddd0;
 }
 .qr-mini span {
-  font-size: 0.68rem;
+  font-size: 0.64rem;
   font-weight: 700;
-  margin-top: 0.35rem;
-  letter-spacing: 0.06em;
+  margin-top: 0.32rem;
+  letter-spacing: 0.05em;
 }
 @media (max-width: 900px) {
   .creator-banner-inner {

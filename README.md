@@ -16,7 +16,8 @@
   <a href="./wallpaper.apk"><strong>⬇ Download Android APK (v1.0.6)</strong></a> &nbsp;•&nbsp;
   <a href="./A_Design_Passion_2027_Gujarati_Calendar.pdf"><strong>📄 Download 2027 PDF</strong></a> &nbsp;•&nbsp;
   <a href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw=="><strong>📸 Instagram</strong></a> &nbsp;•&nbsp;
-  <a href="https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo"><strong>▶ YouTube</strong></a>
+  <a href="https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo"><strong>▶ YouTube</strong></a> &nbsp;•&nbsp;
+  <a href="https://whatsapp.com/channel/0029VbDodyC2Jl8EIYzMsW3E"><strong>💬 WhatsApp Channel</strong></a>
 </p>
 
 <p align="center">
@@ -38,6 +39,7 @@ Follow **A Design Passion** for interior design walkthroughs, architectural layo
 | **Official Logo** | <img src="adp_logo.png" alt="A Design Passion Logo" width="120" /> | **A Design Passion** |
 | **Instagram** | <img src="qr_instagram.png" alt="Instagram QR Code" width="120" /> | [`@a_design_passion00`](https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw==) |
 | **YouTube** | <img src="qr_youtube.png" alt="YouTube QR Code" width="120" /> | [`@adesignpassion`](https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo) |
+| **WhatsApp Channel** | <img src="qr_whatsapp.png" alt="WhatsApp Channel QR Code" width="120" /> | [A Design Passion Channel](https://whatsapp.com/channel/0029VbDodyC2Jl8EIYzMsW3E) |
 | **Contact Email** | — | `nagori.ott01@gmail.com` |
 | **Planned Website URL** | — | `https://adesignpassion.com/calendar2027/` |
 
@@ -104,7 +106,7 @@ To embed a featured **A Design Passion** YouTube video directly on the website (
 
 ### 5. Creator Brand Banner (Logo + Background Banner + Links + QR Codes)
 - Uses the uploaded **16:9 studio banner** (`adp_banner.jpg`) as the dark-scrim background.
-- Features the **square brand logo** (`adp_logo.png`) on the left, **A Design Passion** studio copy in the center, and **scannable QR codes** (`qr_instagram.png` and `qr_youtube.png`) plus direct Instagram, YouTube, and 12-page A4 PDF download buttons.
+- Features the **square brand logo** (`adp_logo.png`) on the left, **A Design Passion** studio copy in the center, and **scannable QR codes** (`qr_instagram.png`, `qr_youtube.png`, and `qr_whatsapp.png`) plus direct Instagram, YouTube, WhatsApp Channel, and 12-page A4 PDF download buttons.
 
 ### 6. Full Interactive Gujarati Calendar 2027 & Side Menu
 - **Side Menu Drawer:** `Full Calendar`, `Holidays 2027`, `Light Mode`, `Dark Mode`, `Desktop Widget`, and `Privacy Policy`.
@@ -119,7 +121,7 @@ To embed a featured **A Design Passion** YouTube video directly on the website (
 - **Privacy & Security Hardened:** Strict `Content-Security-Policy` headers (`index.html`, `_headers`, `vercel.json`), `rel="noopener noreferrer"` on external links, `referrer="strict-origin-when-cross-origin"`, zero tracking scripts, zero cookies, dedicated [`privacy.html`](privacy.html), and HTTPS-ready static deployment.
 
 ### 8. Minimalist Footer
-- Simple copyright text (`© 2027 A Design Passion`), contact email (`nagori.ott01@gmail.com`), secondary **"Download APK"** link, Privacy Policy link, YouTube link, and Instagram icon link.
+- Simple copyright text (`© 2027 A Design Passion`), contact email (`nagori.ott01@gmail.com`), secondary **"Download APK"** link, iOS Widget & App link, Privacy Policy link, YouTube link, WhatsApp Channel link, and Instagram icon link.
 
 ---
 
@@ -209,7 +211,8 @@ calendar2027/
 ├── icon-192.png                      # PWA icon (192x192)
 ├── icon-512.png                      # PWA icon (512x512)
 ├── qr_instagram.png                  # Scannable Instagram QR code
-└── qr_youtube.png                    # Scannable YouTube QR code
+├── qr_youtube.png                    # Scannable YouTube QR code
+└── qr_whatsapp.png                   # Scannable WhatsApp Channel QR code
 ```
 
 ---

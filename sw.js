@@ -1,4 +1,4 @@
-const CACHE_NAME = 'adp-gujcal-2027-v6';
+const CACHE_NAME = 'adp-gujcal-2027-v7';
 const ASSETS = [
   './',
   './index.html',
@@ -12,6 +12,7 @@ const ASSETS = [
   './adp_banner.jpg',
   './qr_instagram.png',
   './qr_youtube.png',
+  './qr_whatsapp.png',
   './icon-192.png'
 ];
 
