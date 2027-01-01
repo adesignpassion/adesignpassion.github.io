@@ -1,4 +1,4 @@
-const CACHE_NAME = 'adp-gujcal-2027-v7';
+const CACHE_NAME = 'adp-gujcal-2027-v8';
 const ASSETS = [
   './',
   './index.html',
@@ -33,7 +33,16 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
   if (url.pathname.endsWith('.apk') || url.pathname.endsWith('.pdf') || url.pathname.endsWith('.zip')) return;
+  // Network-first so version & content updates appear immediately online, falling back to cache offline.
   event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request))
+    fetch(event.request)
+      .then((res) => {
+        if (res && res.ok) {
+          const copy = res.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy)).catch(() => {});
+        }
+        return res;
+      })
+      .catch(() => caches.match(event.request))
   );
 });

@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="./wallpaper.apk"><strong>⬇ Download Android APK (v1.0.7)</strong></a> &nbsp;•&nbsp;
+  <a href="./wallpaper.apk"><strong>⬇ Download Android APK (v1.0.8)</strong></a> &nbsp;•&nbsp;
   <a href="./A_Design_Passion_2027_Gujarati_Calendar.pdf"><strong>📄 Download 2027 PDF</strong></a> &nbsp;•&nbsp;
   <a href="https://www.instagram.com/a_design_passion00?avpt=MTcxMm53ZWw0azZ4Nw=="><strong>📸 Instagram</strong></a> &nbsp;•&nbsp;
   <a href="https://youtube.com/@adesignpassion?si=a4Z8tZIlJq4kICZo"><strong>▶ YouTube</strong></a> &nbsp;•&nbsp;
@@ -134,18 +134,18 @@ Current verified release bundled in this repository:
 | **App Label** | A Design Passion - Calendar 2027 |
 | **Package ID** | `com.adesignpassion.gujaraticalendar2027` |
 | **File Name** | `wallpaper.apk` (placed in the website root) |
-| **Version** | `1.0.7` (`versionCode=8`) |
+| **Version** | `1.0.8` (`versionCode=9`) |
 | **File Size** | `615 KB` (under GitHub's 100 MB file limit) |
 | **Android Support** | Android 8.0+ (`minSdk 26`, `targetSdk 35`) |
 | **Permissions** | **0 permissions** (no internet, location, storage, or tracking) |
 | **Signature** | APK Signature Scheme v2 & v3 verified |
-| **SHA-256** | `5318411e3ecab5ed1b8e5560b1a5a81677db3c409a6403464ea66bd8cc64e99a` |
+| **SHA-256** | `e0774684395e516456575378cdcd40f8110f150301ccd536bdd559c12fe4172b` |
 
 ### How to Upload / Replace `wallpaper.apk` on GitHub
 1. **Option A — Direct Upload (Recommended for files under 25 MB via browser):**
    - Open your GitHub repository → click **Add file → Upload files**.
    - Drag **`wallpaper.apk`** into the **root folder** (right next to `index.html`).
-   - Scroll down, enter a commit message like `Upload Gujarati Calendar 2027 APK v1.0.7`, and click **Commit changes**.
+   - Scroll down, enter a commit message like `Upload Gujarati Calendar 2027 APK v1.0.8`, and click **Commit changes**.
    - Both download buttons (`href="./wallpaper.apk" download="wallpaper.apk"`) will immediately serve the uploaded APK!
 
 2. **Option B — Using Git CLI (Recommended for updates):**
@@ -158,7 +158,7 @@ Current verified release bundled in this repository:
 
 3. **Option C — GitHub Releases (Optional backup mirror for version history):**
    - Go to **Releases → Draft a new release** on GitHub.
-   - Create tag `v1.0.7`, attach `wallpaper.apk`, paste the SHA-256 checksum in the release notes, and publish.
+   - Create tag `v1.0.8`, attach `wallpaper.apk`, paste the SHA-256 checksum in the release notes, and publish.
    - You can link directly to `https://github.com/<USERNAME>/<REPO>/releases/latest/download/wallpaper.apk`.
 
 ### HTML Snippet for the APK Download Button
@@ -173,7 +173,7 @@ Current verified release bundled in this repository:
 
 ---
 
-## Companion Android App Features (Included in `wallpaper.apk` v1.0.7)
+## Companion Android App Features (Included in `wallpaper.apk` v1.0.8)
 - **Full Interactive Gujarati Calendar 2027** with click-to-enlarge date popup.
 - **Side Menu:** Full Calendar, Holidays 2027, Light Mode, Dark Mode, Set Daily Live Wallpaper, About & Privacy, plus **Instagram (`@a_design_passion00`)**, **YouTube (`@adesignpassion`)**, and **WhatsApp Channel** quick links & offline QR codes.
 - **Dark-Mode Home Screen Widget** showing today's date, Gujarati tithi, Vikram Samvat, and next holiday.
@@ -200,7 +200,7 @@ calendar2027/
 ├── sw.js                             # Offline-ready service worker (relative paths)
 ├── _headers                          # Security headers for Cloudflare Pages / Netlify
 ├── vercel.json                       # Security headers & APK download headers for Vercel
-├── wallpaper.apk                     # Signed Android APK v1.0.7 (615 KB, 0 permissions)
+├── wallpaper.apk                     # Signed Android APK v1.0.8 (615 KB, 0 permissions)
 ├── ADP_Calendar_2027_iOS_Widget_Scriptable.js   # Instant dark-mode iOS widget (Small/Medium/Large, offline)
 ├── ADP_Calendar_2027_iOS_Xcode.zip   # Complete native SwiftUI iOS App + WidgetKit Xcode project
 ├── A_Design_Passion_2027_Gujarati_Calendar.pdf   # 12-page print-ready A4 PDF
